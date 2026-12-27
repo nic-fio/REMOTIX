@@ -65,7 +65,8 @@ Without a written licence from the Author, You may not:
 
 ## 4. Licences for other uses
 
-For Commercial Use or anything else in section 3, write to **remotix@nicfio.it**. The Author may grant a
+For Commercial Use or anything else in section 3, open an issue at
+<https://github.com/nic-fio/REMOTIX/issues>. The Author may grant a
 licence, free of charge or for a fee, on terms agreed case by case. Nothing in this licence obliges the Author
 to grant one.
 

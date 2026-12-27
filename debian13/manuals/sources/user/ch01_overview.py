@@ -159,7 +159,7 @@ S_DESKTOPS = p("REMOTIX works with <b>GNOME</b>, <b>KDE Plasma</b>, <b>XFCE</b> 
          "Your settings.")
 
 S_LICENCE = p("REMOTIX is free for personal use and for non-profit associations, churches and religious institutes; "
-              "any other use needs a written licence from the author (" + c("remotix@nicfio.it") + "). The source "
+              "any other use needs a written licence from the author (" + c("github.com/nic-fio/REMOTIX/issues") + "). The source "
               "code may be read and checked, but not modified or redistributed.", lead=True) + \
     p("The licence concerns whoever installs and runs the server: people who only connect with a browser need "
       "nothing from it. Its full text is in " + sysf("/usr/share/doc/remotix/copyright") + " after installation, "
